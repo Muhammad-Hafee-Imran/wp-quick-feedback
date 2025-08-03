@@ -1,0 +1,52 @@
+.wpqf-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.feedback-buttons{
+    display: flex;
+    justify-content: space-around;
+    margin: 4px;
+}
+
+.wpqf-feedback-button:focus,
+.submit-btn:focus,
+.wpqf-textarea:focus {
+  outline: none;            
+  box-shadow: none;         
+}
+
+.div-submit-btn {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: end;   
+}
+
+.wpqf-feedback-button{
+    background: none;
+    font-size:  2rem;
+    border: none;
+    cursor: pointer;
+    transition: filter 0.3s ease;
+}
+
+.wpqf-label{
+    font-size: 0.9rem;
+}
+
+.wpqf-feedback-button.selected{
+    filter: none;
+}
+
+.wpqf-feedback-button:hover{
+    filter:none;
+}
+
+.wpqf-feedback-button:not(.selected):not(:hover) {
+    filter: grayscale(100%);
+}
+
+.feedback-success{
+    display: none;
+}

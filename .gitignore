@@ -1,0 +1,32 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Node and Composer
+node_modules/
+vendor/
+
+# Build / dist (if you compile assets)
+dist/
+build/
+
+# Logs and debug files
+*.log
+*.zip
+*.bak
+
+# OS-specific
+*.swp
+*.swo
+
+# IDE/editor config
+.vscode/
+.idea/
+
+# WordPress-specific
+wp-config.php
+.htaccess
+
+# Env/Secrets
+.env
+.env.*
